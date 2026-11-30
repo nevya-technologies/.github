@@ -3,8 +3,6 @@
 Calm, offline-first software built to ease everyday noise and bring humans closer together.
 
 - **Official Website:** [nevyatechnologies.com](https://nevyatechnologies.com)
-- **About NEVYA Technologies:** [nevyatechnologies.com/about](https://nevyatechnologies.com/about)
-- **NEVYA & moi App:** [nevyatechnologies.com/app](https://nevyatechnologies.com/app)
 - **15-Day Founding Circle (Private Apple TestFlight):** [nevyatechnologies.com/testers](https://nevyatechnologies.com/testers)
 - **Founder's Story:** [nevyatechnologies.com/story](https://nevyatechnologies.com/story)
 - **Contact:** contact@nevyatechnologies.com
